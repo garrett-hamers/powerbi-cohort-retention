@@ -1,14 +1,16 @@
 # Private Repository Operations
 
 Atlyn Cohort Retention's GitHub source repository may be private while its
-Microsoft AppSource offer remains public. Changing GitHub visibility is an
-owner or administrator action; it is not implemented in source code and must
-not be simulated by changing Partner Center offer or plan visibility.
+Microsoft AppSource offer is managed separately. Changing GitHub visibility is
+an owner or administrator action; it is not implemented in source code and
+must not be simulated by changing Partner Center offer or plan visibility.
 
 ## Invariants
 
-- Keep the AppSource offer published and publicly discoverable. Do not change
-  its visibility or pricing as part of a GitHub repository change.
+- Do not change the AppSource offer's visibility or pricing as part of a
+  GitHub repository change. Partner Center must establish the offer's current
+  publication state; repository history alone is not evidence that it is
+  published or publicly discoverable.
 - Preserve the visual display name, GUID, package filename, version contract,
   API version, and packaged behavior for a privacy-only transition.
 - Keep the lowercase `certification` branch readable. Do not force-push,
@@ -65,8 +67,8 @@ as the public support, privacy, or terms URL.
       `https://www.atlynco.com/docs/faq`,
       `https://www.atlynco.com/legal/privacy`, and
       `https://www.atlynco.com/legal/terms`.
-- [ ] Test those URLs from a signed-out or private browser window and confirm
-      the live AppSource offer remains published.
+- [ ] Test those URLs from a signed-out or private browser window and have
+      Partner Center confirm the AppSource offer's current publication state.
 
 ## Visibility change and follow-up
 
