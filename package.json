@@ -3,6 +3,10 @@
   "version": "1.0.3",
   "description": "Atlyn Cohort Retention Power BI custom visual",
   "private": true,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/garrett-hamers/powerbi-cohort-retention.git"
+  },
   "scripts": {
     "build": "webpack --mode production",
     "test": "jest --runInBand",
@@ -49,5 +53,9 @@
     "uuid": "11.1.1",
     "hono": "4.12.34",
     "nanoid": "3.3.18"
-  }
+  },
+  "bugs": {
+    "url": "https://www.atlynco.com/docs/faq"
+  },
+  "homepage": "https://www.atlynco.com/docs/faq"
 }

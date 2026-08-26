@@ -30,8 +30,8 @@ const SCREENSHOT_MAX_COUNT = 5;
 const MINIMUM_DESCRIPTION_LENGTH = 120;
 
 /** Partner Center listing URLs that pbiviz.json has no field for. */
-const PRIVACY_POLICY_URL = "https://atlynco.com/legal/privacy";
-const TERMS_URL = "https://atlyn.io/legal/terms";
+const PRIVACY_POLICY_URL = "https://www.atlynco.com/legal/privacy";
+const TERMS_URL = "https://www.atlynco.com/legal/terms";
 
 /** RFC 2606 / RFC 6761 reserved names that Partner Center validation rejects. */
 const RESERVED_TLDS = ["example", "invalid", "test", "localhost"];

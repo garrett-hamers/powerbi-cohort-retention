@@ -156,6 +156,14 @@ support or privacy URL, or a reserved-domain contact address. It emits
 hashes and dimensions, an empty `blockers` array, and a non-blocking
 `ownerActions` list of the steps that can only be completed in Partner Center.
 
+## Private repository operations
+
+The source repository may be private while the AppSource offer remains public. Follow
+[PRIVATE_REPOSITORY_OPERATIONS.md](PRIVATE_REPOSITORY_OPERATIONS.md) before changing
+GitHub visibility. The public support, privacy, and terms URLs must remain reachable
+without GitHub access; the GitHub URL in `pbiviz.json` is a source pointer, not a
+public support or legal endpoint.
+
 The visual has no network or external-asset dependencies, uses no privileges,
 and preserves its visual GUID in `pbiviz.json` and the generated package metadata.
 The automated tests use mocked Power BI host APIs; they do not constitute

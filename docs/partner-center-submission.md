@@ -26,7 +26,7 @@ and
 | Version (four parts) | `visual.version` | `1.0.3.0` |
 | API version | `apiVersion` | `5.11.0` |
 | Description | `visual.description` | See [section 2](#2-listing-description). 641 characters. |
-| Support URL | `visual.supportUrl` | `https://atlyn.io/contact` |
+| Support URL | `visual.supportUrl` | `https://www.atlynco.com/docs/faq` |
 | Source URL | `visual.gitHubUrl` | `https://github.com/garrett-hamers/powerbi-cohort-retention` |
 | Author name | `author.name` | `Atlyn` |
 | Author email | `author.email` | `atlyn.help@gmail.com` |
@@ -121,14 +121,14 @@ No screenshot is mocked up, retouched, or drawn by hand.
 
 ## 6. Support URL
 
-`https://atlyn.io/contact` — verified live (HTTP 200) and starts with `https://`.
+`https://www.atlynco.com/docs/faq` — verified live (HTTP 200) and starts with `https://`.
 
 ## 7. Privacy policy URL
 
-`https://atlynco.com/legal/privacy` — owner-confirmed Partner Center privacy URL; starts with
+`https://www.atlynco.com/legal/privacy` — owner-confirmed Partner Center privacy URL; starts with
 `https://`.
 
-Terms of service: `https://atlyn.io/legal/terms`.
+Terms of service: `https://www.atlynco.com/legal/terms`.
 
 ## 8. EULA
 
@@ -424,8 +424,8 @@ state also gives actionable role-well guidance.
 | Visual version | `1.0.3.0` |
 | Package filename | `atlyn-cohort-retention.pbiviz` (built to `dist/atlyn-cohort-retention.pbiviz`) |
 | Storefront Blob path | `cohort-retention/1.0.3.0/atlyn-cohort-retention.pbiviz` |
-| SHA-256 | `e582bc85aaa006343fde4b251f79ca62c2cc8bbdc2fa86d0a12d34a58c0e4aa7` |
-| Size | 22,187 bytes |
+| SHA-256 | `689daeada099f3f63c3bacefc6bb550fed4137ec2115e33dc6788ddcb85dfecb` |
+| Size | 22,202 bytes |
 | Packaged CSS | 5,167 bytes, inline as `content.css` |
 | Resource entry | `resources/atlynCohortRetentionD9F6B5A21F844B6DA0F78C2C4E2E6A11.pbiviz.json` |
 
@@ -540,11 +540,11 @@ Combined with the `.gitattributes` LF pin, the artifact is identical on every pl
 
 | Environment | SHA-256 | Size |
 | --- | --- | --- |
-| Windows, Node 24.17.0, zlib 1.3.1-e00f703 | `e582bc85aaa006343fde4b251f79ca62c2cc8bbdc2fa86d0a12d34a58c0e4aa7` | 22,187 bytes |
+| Windows, Node 24.17.0, zlib 1.3.1-e00f703 | `689daeada099f3f63c3bacefc6bb550fed4137ec2115e33dc6788ddcb85dfecb` | 22,202 bytes |
 
 **Confirmed identical across three consecutive local builds**, so
-`e582bc85aaa006343fde4b251f79ca62c2cc8bbdc2fa86d0a12d34a58c0e4aa7`
-at 22,187 bytes is the value to publish in the release manifest, under
+`689daeada099f3f63c3bacefc6bb550fed4137ec2115e33dc6788ddcb85dfecb`
+at 22,202 bytes is the value to publish in the release manifest, under
 `cohort-retention/1.0.3.0/`.
 
 If the values ever diverge, take the authoritative hash and byte size from
@@ -552,6 +552,8 @@ If the values ever diverge, take the authoritative hash and byte size from
 hash from one environment with a binary from another.
 
 **Do not publish any earlier hash.** Superseded, newest first:
+`e582bc85aaa006343fde4b251f79ca62c2cc8bbdc2fa86d0a12d34a58c0e4aa7` (22,187 bytes — the
+previous `1.0.3.0` package before the public support and legal endpoint metadata update),
 `f55ddede50b575a1dc072a6751a3416f7621e2a48cbf1acc0ba608b9810da593` (21,904 bytes — the
 previous `1.0.3.0` package before the native matrix parser repair),
 `233a102d216943acc0701d459ae7e54ab1518b4365c20a906f6df2b766466d96` (21,914 bytes — the
@@ -732,6 +734,26 @@ Partner Center and publishing actions cannot be completed from this repository.
    `cohort-retention/1.0.0.0/` artifact alone rather than overwriting it; the whole
    point of the version bump is that two different files never share one version
    number. This repository does not touch Azure or the storefront.
+
+## 11a. Private-source transition evidence boundary
+
+On 2026-08-26, the remote lowercase `certification` branch was verified at
+`f33a9dc672f59bed9e21536784c4ef2a93b3afd6`. That commit's metadata is version
+`1.0.1.0` with API `5.11.0`; its recorded `1.0.1.0` package is the historical
+`8b05ff89d5a57282e052f74ceb286695100930e02d6413c414ff085dd83f6de5` at 21,827
+bytes.
+
+This is repository evidence only, not an authenticated Microsoft certification
+record. The existing historical statements that the visual was not certified or
+published remain unchanged. Current `main` differs from that branch in 29 files
+and carries version `1.0.3.0`, so exact reviewed-commit and package parity is not
+established. Partner Center must confirm the exact reviewed source commit,
+package SHA-256, version, API version, and offer publication status before any
+visibility change or release handoff.
+
+Public support, privacy, and terms URLs must remain reachable without GitHub
+authentication. The `visual.gitHubUrl` value is a source pointer and may become
+private; it is not a substitute for those public endpoints.
 
 ## 12. Status
 
