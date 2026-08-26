@@ -346,7 +346,7 @@ describe("AppSource submission assets", () => {
     expect(pbiviz.visual.guid).toBe("atlynCohortRetentionD9F6B5A21F844B6DA0F78C2C4E2E6A11");
     expect(pbiviz.visual.version).toMatch(/^\d+\.\d+\.\d+\.\d+$/);
     expect(pbiviz.visual.description.length).toBeGreaterThanOrEqual(120);
-    expect(pbiviz.visual.supportUrl).toBe("https://atlyn.io/contact");
+    expect(pbiviz.visual.supportUrl).toBe("https://www.atlynco.com/docs/faq");
     expect(pbiviz.author.name).toBe("Atlyn");
     expect(pbiviz.author.email).toBe("atlyn.help@gmail.com");
     expect(pbiviz.assets.icon).toBe("assets/icon.png");
@@ -367,8 +367,9 @@ describe("AppSource submission assets", () => {
     );
     [
       "atlynCohortRetentionD9F6B5A21F844B6DA0F78C2C4E2E6A11",
-      "https://atlyn.io/contact",
-      "https://atlynco.com/legal/privacy",
+      "https://www.atlynco.com/docs/faq",
+      "https://www.atlynco.com/legal/privacy",
+      "https://www.atlynco.com/legal/terms",
       "atlyn.help@gmail.com",
       "assets/partner-center-logo-300.png",
       "assets/icon.png",

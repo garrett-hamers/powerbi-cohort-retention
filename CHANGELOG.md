@@ -2,6 +2,20 @@
 
 ## Unreleased
 
+- **Prepared the source repository for a private-source transition without changing
+  the visual identity or package contract.** Repository metadata now points to this
+  project, AppSource support and legal references use the public Atlyn endpoints,
+  and `PRIVATE_REPOSITORY_OPERATIONS.md` records the owner-only visibility,
+  validation-access, and evidence-boundary checklist. The lowercase `certification`
+  branch was verified at `f33a9dc672f59bed9e21536784c4ef2a93b3afd6` with version
+  `1.0.1.0` and API `5.11.0`; current `main` is `1.0.3.0` and is not claimed to
+  be certified or published. Partner Center must confirm the exact reviewed commit,
+  package, and offer status.
+- Rebuilt the `1.0.3.0` package after the public support and legal endpoint
+  metadata update. The current deterministic artifact is
+  `689daeada099f3f63c3bacefc6bb550fed4137ec2115e33dc6788ddcb85dfecb` at
+  22,202 bytes; the prior `e582bc85...` value is superseded and remains
+  historical rather than being silently replaced.
 - **Cleared the transitive npm audit blocker.** The current Power BI tooling
   (`powerbi-visuals-tools` `7.2.1` and `postcss` `8.5.25`) now resolves `nanoid`
   through a narrow `3.3.18` override, the first patched version for the reported

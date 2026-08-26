@@ -2,7 +2,7 @@
 
 **Product:** Atlyn Cohort Retention (Power BI custom visual)
 **Licensor:** Atlyn ("Atlyn", "we", "us")
-**Contact:** <atlyn.help@gmail.com> — https://atlyn.io/contact
+**Contact:** <atlyn.help@gmail.com> — https://www.atlynco.com/docs/faq
 **Effective date:** 2025
 
 This End User License Agreement ("Agreement") is a legal agreement between you
@@ -56,7 +56,7 @@ the report author binds to it.
 - The Software does not collect, transmit, store, or sell your data, and Atlyn
   receives no telemetry from it.
 
-Atlyn's privacy policy is published at https://atlynco.com/legal/privacy and applies
+Atlyn's privacy policy is published at https://www.atlynco.com/legal/privacy and applies
 to the Atlyn website and to any support correspondence you send us. It does not
 change the fact that the Software itself transmits nothing.
 
@@ -65,8 +65,8 @@ Your use of Power BI remains governed by your agreement with Microsoft.
 ## 4. Support
 
 Support is provided on a commercially reasonable, best-effort basis through
-https://atlyn.io/contact and <atlyn.help@gmail.com>. Atlyn's general terms of
-service are published at https://atlyn.io/legal/terms.
+https://www.atlynco.com/docs/faq and <atlyn.help@gmail.com>. Atlyn's general terms of
+service are published at https://www.atlynco.com/legal/terms.
 
 ## 5. Third-party components
 
